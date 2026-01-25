@@ -1,5 +1,8 @@
 venv/
 __pycache__/
-*.h5
+*.pyd
+*.dll
+*.so
 *.zip
+*.h5
 *.npz
